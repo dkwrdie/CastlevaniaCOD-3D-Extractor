@@ -1,0 +1,31 @@
+# Game dumps, ROMs, and proprietary game assets (NEVER commit these)
+*.iso
+*.xiso
+*.dar
+*.xbe
+*.xmv
+*.wma
+Game_Assets/
+Exported_Assets/
+Exported_Test/
+extracted_*/
+unified_*/
+
+# Local user settings & Python cache
+extractor_config.json
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# PyInstaller build outputs & executables
+build/
+dist/
+*.spec
+*.exe
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
